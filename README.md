@@ -22,7 +22,7 @@ A estrutura utiliza elementos como `header`, `nav`, `main`, `section`, `article`
 
 1. Baixe ou extraia o projeto mantendo a estrutura de pastas.
 2. Abra `index.html` em um navegador. Para desenvolvimento, você também pode abrir a pasta no Visual Studio Code e usar uma extensão de servidor local, como Live Server.
-3. Mantenha uma conexão com a internet para carregar Bootstrap, a fonte DM Sans e as imagens externas.
+3. Mantenha uma conexão com a internet para carregar Bootstrap e a fonte DM Sans. As imagens do site são locais.
 
 Não é necessário instalar dependências nem executar um processo de build.
 
@@ -37,6 +37,12 @@ IndusTech/
 ├── README.md
 ├── README.txt
 ├── images/
+│   ├── compressor-industrial.jpg
+│   ├── esteira-transportadora.jpg
+│   ├── fresadora-industrial.jpg
+│   ├── industech-icon.png
+│   ├── motor-eletrico.jpg
+│   ├── prensa-hidraulica.jpg
 │   └── torno-cnc.jpg
 ├── css/
 │   └── style.css
@@ -50,4 +56,4 @@ A identidade visual usa azul-marinho (`#14283F`), laranja (`#F28C28`), cinza-cla
 
 ## Observação
 
-O conteúdo tem caráter informativo e demonstrativo. A foto local do torno CNC é de Sven Daniel, via [Unsplash](https://unsplash.com/photos/a-close-up-of-a-machine-DV_rG1mjDxs), e está disponível sob a Licença Unsplash. As demais imagens e recursos externos dependem de conexão com a internet.
+O conteúdo tem caráter informativo e demonstrativo. Todas as imagens e o ícone utilizados no site foram obtidos da [pasta do IndusTech no Google Drive](https://drive.google.com/drive/u/1/folders/1QMjAl0LtCnv-EPh8iDKhzOi_BbLLAM4Q) e estão salvos localmente em `images/`. Apenas Bootstrap e a fonte DM Sans são carregados externamente.
