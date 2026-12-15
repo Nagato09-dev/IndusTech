@@ -95,6 +95,12 @@ figure {
   text-align: center;
 }
 
+.card-img-top:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease-in-out;
+                                                                                               
+}                                                                         
+
 .catalog-toolbar > section {
   max-width: 780px;
 }
@@ -124,3 +130,4 @@ figure {
     flex-direction: column;
   }
 }
+
