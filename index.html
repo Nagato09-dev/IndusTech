@@ -21,7 +21,7 @@
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
         <span class="navbar-toggler-icon" aria-hidden="true"></span>
       </button>
-      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2 collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2 collapse navbar-collapse justify-content-lg-end" id="menu">
         <li class="nav-item"><a class="nav-link active" href="index.html" aria-current="page">Início</a></li>
         <li class="nav-item"><a class="nav-link" href="maquinas.html">Máquinas</a></li>
         <li class="nav-item"><a class="nav-link" href="setores.html">Setores</a></li>
@@ -31,27 +31,32 @@
   </header>
 
   <main>
-    <section class="home-banner bg-warning border-bottom border-4 d-flex align-items-center" aria-labelledby="home-title">
-      <header class="container d-flex justify-content-between align-items-center gap-4 py-5">
-        <section class="col-lg-9">
-          <p class="small fw-bold text-uppercase text-primary">INDUSTECH · PORTAL INDUSTRIAL</p>
+    <section class="home-banner d-flex align-items-center" aria-labelledby="home-title">
+      <figure class="home-banner__image" aria-hidden="true">
+        <img src="https://drive.google.com/thumbnail?id=1zjDcuzzA9l15aYpdQhdDQlqB4mwRxy0_&amp;sz=w1600" alt="" aria-hidden="true">
+      </figure>
+      <header class="container home-banner__content text-center py-5">
+        <section class="home-banner__copy mx-auto">
+          <p class="small fw-bold text-uppercase text-warning">INDUSTECH · PORTAL INDUSTRIAL</p>
           <h1 id="home-title">Conhecimento que move a indústria.</h1>
-          <p>Explore máquinas, setores e profissões. Entenda como a indústria funciona e conheça as pessoas e tecnologias por trás da produção.</p>
-          <a class="btn btn-primary btn-lg mt-2" href="maquinas.html">Explorar o portal <span aria-hidden="true">→</span></a>
+          <p class="lead">Explore máquinas, setores e profissões. Entenda como a indústria funciona e conheça as pessoas e tecnologias por trás da produção.</p>
+          <a class="btn btn-warning btn-lg mt-2 fw-bold text-primary" href="maquinas.html">Explorar o portal <span aria-hidden="true">→</span></a>
         </section>
-        <aside class="border-start border-dark ps-4 fw-bold text-primary d-none d-lg-block" aria-label="Temas do portal">
-          TECNOLOGIA<br>PRODUÇÃO<br>CONHECIMENTO
-        </aside>
+        <ul class="home-banner__topics list-unstyled d-flex flex-wrap justify-content-center gap-2 mt-4 mb-0" aria-label="Temas do portal">
+          <li>TECNOLOGIA</li>
+          <li>PRODUÇÃO</li>
+          <li>CONHECIMENTO</li>
+        </ul>
       </header>
     </section>
 
     <section class="py-5" id="sobre" aria-labelledby="about-title">
-      <article class="container row align-items-center g-5">
-        <header class="col-lg-5">
+      <article class="container text-center">
+        <header class="home-about__heading mx-auto">
           <p class="small fw-bold text-uppercase text-primary">SOBRE O PORTAL</p>
           <h2 id="about-title">Um ponto de partida para entender a indústria.</h2>
         </header>
-        <section class="col-lg-7" aria-labelledby="about-copy-title">
+        <section class="home-about__copy mx-auto mt-4" aria-labelledby="about-copy-title">
           <h3 class="visually-hidden" id="about-copy-title">O que você encontra no IndusTech</h3>
           <p class="lead">O IndusTech é um portal informativo para quem deseja conhecer melhor o ambiente industrial. Reunimos informações sobre equipamentos, setores de produção e profissionais, organizadas de forma simples e acessível.</p>
           <p class="text-secondary mb-0">Seja você estudante, curioso ou alguém que já trabalha na área, aqui é possível descobrir como diferentes partes da indústria se conectam.</p>
@@ -60,12 +65,10 @@
     </section>
 
     <section class="py-5 bg-light" aria-labelledby="explore-title">
-      <header class="container section-heading d-flex justify-content-between align-items-end gap-4 mb-4">
-        <section>
-          <p class="small fw-bold text-uppercase text-primary">EXPLORE O INDUSTECH</p>
-          <h2 id="explore-title">Conhecimento em três caminhos.</h2>
-        </section>
-        <p class="mb-0">Escolha um assunto e comece a explorar.</p>
+      <header class="container text-center mb-4">
+        <p class="small fw-bold text-uppercase text-primary">EXPLORE O INDUSTECH</p>
+        <h2 id="explore-title">Conhecimento em três caminhos.</h2>
+        <p class="mb-0 text-secondary">Escolha um assunto e comece a explorar.</p>
       </header>
       <ul class="container row g-4 list-unstyled mb-0">
         <li class="col-md-4">
@@ -102,12 +105,12 @@
     </section>
 
     <section class="bg-secondary text-white py-5" aria-labelledby="next-step-title">
-      <header class="container d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+      <header class="container text-center py-5">
         <section>
           <p class="small fw-bold text-uppercase text-warning">SEU PRÓXIMO PASSO</p>
           <h2 id="next-step-title">O conhecimento industrial começa aqui.</h2>
         </section>
-        <a class="btn btn-warning btn-lg" href="setores.html">Explorar os setores <span aria-hidden="true">→</span></a>
+        <a class="btn btn-warning btn-lg mt-2" href="setores.html">Explorar os setores <span aria-hidden="true">→</span></a>
       </header>
     </section>
   </main>
