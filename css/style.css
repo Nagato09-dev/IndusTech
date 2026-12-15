@@ -1,19 +1,34 @@
 :root {
-    --navy: #14283F;
-    --orange: #F28C28;
-    --light: #E9EEF2;
-    --slate: #263746;
-    --bs-primary: #14283F;
-    --bs-primary-rgb: 20, 40, 63;
-    --bs-secondary: #263746;
-    --bs-secondary-rgb: 38, 55, 70;
-    --bs-warning: #F28C28;
-    --bs-warning-rgb: 242, 140, 40;
-    --bs-light: #E9EEF2;
-    --bs-light-rgb: 233, 238, 242;
+  --navy: #14283F;
+  --orange: #F28C28;
+  --light: #E9EEF2;
+  --slate: #263746;
+  --bs-primary: #14283F;
+  --bs-primary-rgb: 20, 40, 63;
+  --bs-secondary: #263746;
+  --bs-secondary-rgb: 38, 55, 70;
+  --bs-warning: #F28C28;
+  --bs-warning-rgb: 242, 140, 40;
+  --bs-light: #E9EEF2;
+  --bs-light-rgb: 233, 238, 242;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+}
+
+figure {
+  margin-bottom: 0;
 }
 
 @media (max-width: 767px) {
-    .home-banner { text-align: center; }
-    .section-heading, .catalog-toolbar { align-items: stretch !important; flex-direction: column; }
+  .home-banner {
+    text-align: center;
+  }
+
+  .section-heading,
+  .catalog-toolbar {
+    align-items: stretch !important;
+    flex-direction: column;
+  }
 }

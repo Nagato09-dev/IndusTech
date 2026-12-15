@@ -1,43 +1,159 @@
 <!doctype html>
-<!DOCTYPE html>
-
-<!DOCTYPE html>
-
 <html lang="pt-BR">
-<head><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
-<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="Cat&aacute;logo informativo de m&aacute;quinas e equipamentos industriais." name="description"/>
-<title>M&aacute;quinas | IndusTech</title>
-<link crossorigin="anonymous" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" rel="stylesheet"/>
-<link href="css/style.css" rel="stylesheet"/>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Catálogo informativo de máquinas e equipamentos industriais.">
+  <title>Máquinas | IndusTech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="font-sans-serif" style="font-family: 'DM Sans', sans-serif;">
-<nav class="navbar navbar-expand-lg navbar-dark bg-primary py-3 sticky-top"><div class="container">
-<a class="navbar-brand fw-bold" href="index.html"><span class="badge bg-warning text-dark me-1">I</span> Indus<span>Hub</span></a>
-<button aria-label="Abrir menu" class="navbar-toggler" data-bs-target="#menu" data-bs-toggle="collapse" type="button"><span class="navbar-toggler-icon"></span></button>
-<div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link active" href="maquinas.html">M&aacute;quinas</a></li><li class="nav-item"><a class="nav-link" href="setores.html">Setores</a></li><li class="nav-item"><a class="nav-link" href="profissionais.html">Profissionais</a></li>
-</ul></div></div></nav>
-<main>
-<section class="bg-primary text-white py-5"><div class="container"><p class="small fw-bold text-uppercase text-primary">EQUIPAMENTOS INDUSTRIAIS</p><h1>M&aacute;quinas que <span>movem</span> a produ&ccedil;&atilde;o.</h1><p>Conhe&ccedil;a equipamentos presentes em diferentes processos industriais, entenda suas aplica&ccedil;&otilde;es e descubra seus principais componentes.</p></div></section>
-<section class="py-5"><div class="container">
-<div class="d-flex justify-content-between align-items-end gap-4 mb-4"><div><h2 class="mb-1">Cat&aacute;logo de m&aacute;quinas</h2><p class="text-secondary mb-0">Explore os equipamentos por nome ou categoria.</p></div><div class="w-100"><input aria-label="Pesquisar m&aacute;quina" class="form-control" id="searchInput" placeholder="Pesquisar m&aacute;quina..." type="search"/></div></div>
-<div aria-label="Filtrar por categoria" class="d-flex flex-wrap gap-2 my-3" role="group">
-<button class="btn btn-outline-primary btn-sm active" data-filter="todos">Todas</button><button class="btn btn-outline-primary btn-sm" data-filter="usinagem">Usinagem</button><button class="btn btn-outline-primary btn-sm" data-filter="movimentacao">Movimenta&ccedil;&atilde;o</button><button class="btn btn-outline-primary btn-sm" data-filter="energia">Energia</button><button class="btn btn-outline-primary btn-sm" data-filter="processamento">Processamento</button>
-</div>
-<div class="row g-4 mt-1" id="machineGrid">
-<div class="col-md-6 col-lg-4 machine-item" data-category="usinagem" data-name="torno cnc"><article class="card h-100 overflow-hidden"><img alt="M&aacute;quina industrial de usinagem" class="img-fluid w-100" src="https://images.unsplash.com/photo-1565439399-9d9e5c7b5d1a?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/><div class="card-body"><span class="small fw-bold text-warning-emphasis">USINAGEM</span><h3>Torno CNC</h3><p>Realiza opera&ccedil;&otilde;es de usinagem para produzir pe&ccedil;as cil&iacute;ndricas com precis&atilde;o e repetibilidade.</p><button class="btn btn-link p-0 text-primary text-decoration-none" data-bs-target="#infoModal" data-bs-toggle="modal" data-info="O torno CNC remove material de uma pe&ccedil;a em rota&ccedil;&atilde;o usando ferramentas de corte controladas por computador. &Eacute; utilizado na fabrica&ccedil;&atilde;o de eixos, buchas, polias e componentes de precis&atilde;o." data-title="Torno CNC">Ver detalhes <b>&rarr;</b></button></div></article></div>
-<div class="col-md-6 col-lg-4 machine-item" data-category="processamento" data-name="prensa hidraulica"><article class="card h-100 overflow-hidden"><img alt="Equipamento industrial em ambiente fabril" class="img-fluid w-100" src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/><div class="card-body"><span class="small fw-bold text-warning-emphasis">PROCESSAMENTO</span><h3>Prensa hidr&aacute;ulica</h3><p>Utiliza press&atilde;o hidr&aacute;ulica para moldar, comprimir ou conformar diferentes materiais.</p><button class="btn btn-link p-0 text-primary text-decoration-none" data-bs-target="#infoModal" data-bs-toggle="modal" data-info="A prensa hidr&aacute;ulica usa um sistema de fluido pressurizado para gerar for&ccedil;a. Pode ser aplicada em conforma&ccedil;&atilde;o, estampagem, montagem e compacta&ccedil;&atilde;o, conforme o projeto e os dispositivos instalados." data-title="Prensa hidr&aacute;ulica">Ver detalhes <b>&rarr;</b></button></div></article></div>
-<div class="col-md-6 col-lg-4 machine-item" data-category="movimentacao" data-name="esteira transportadora"><article class="card h-100 overflow-hidden"><img alt="Linha de produ&ccedil;&atilde;o industrial" class="img-fluid w-100" src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/><div class="card-body"><span class="small fw-bold text-warning-emphasis">MOVIMENTA&Ccedil;&Atilde;O</span><h3>Esteira transportadora</h3><p>Movimenta materiais e produtos entre diferentes etapas de uma linha de produ&ccedil;&atilde;o.</p><button class="btn btn-link p-0 text-primary text-decoration-none" data-bs-target="#infoModal" data-bs-toggle="modal" data-info="A esteira transportadora desloca materiais por meio de uma correia ou superf&iacute;cie m&oacute;vel. &Eacute; comum em linhas de montagem, centros de distribui&ccedil;&atilde;o e processos de embalagem." data-title="Esteira transportadora">Ver detalhes <b>&rarr;</b></button></div></article></div>
-<div class="col-md-6 col-lg-4 machine-item" data-category="energia" data-name="motor eletrico"><article class="card h-100 overflow-hidden"><img alt="Motor e componentes industriais" class="img-fluid w-100" src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/><div class="card-body"><span class="small fw-bold text-warning-emphasis">ENERGIA</span><h3>Motor el&eacute;trico</h3><p>Converte energia el&eacute;trica em energia mec&acirc;nica para acionar m&aacute;quinas e sistemas.</p><button class="btn btn-link p-0 text-primary text-decoration-none" data-bs-target="#infoModal" data-bs-toggle="modal" data-info="Motores el&eacute;tricos acionam bombas, ventiladores, compressores, esteiras e muitas outras m&aacute;quinas. A sele&ccedil;&atilde;o depende de pot&ecirc;ncia, rota&ccedil;&atilde;o, tens&atilde;o, regime de trabalho e ambiente de instala&ccedil;&atilde;o." data-title="Motor el&eacute;trico">Ver detalhes <b>&rarr;</b></button></div></article></div>
-<div class="col-md-6 col-lg-4 machine-item" data-category="energia" data-name="compressor de ar"><article class="card h-100 overflow-hidden"><img alt="Equipamento t&eacute;cnico industrial" class="img-fluid w-100" src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/><div class="card-body"><span class="small fw-bold text-warning-emphasis">ENERGIA</span><h3>Compressor de ar</h3><p>Comprime e fornece ar para ferramentas pneum&aacute;ticas e processos industriais.</p><button class="btn btn-link p-0 text-primary text-decoration-none" data-bs-target="#infoModal" data-bs-toggle="modal" data-info="O compressor eleva a press&atilde;o do ar para armazen&aacute;-lo ou distribu&iacute;-lo em uma rede pneum&aacute;tica. Exige aten&ccedil;&atilde;o &agrave; drenagem de condensado, filtros, lubrifica&ccedil;&atilde;o quando aplic&aacute;vel e inspe&ccedil;&otilde;es de seguran&ccedil;a." data-title="Compressor de ar">Ver detalhes <b>&rarr;</b></button></div></article></div>
-<div class="col-md-6 col-lg-4 machine-item" data-category="usinagem" data-name="fresadora"><article class="card h-100 overflow-hidden"><img alt="Equipamentos de fabrica&ccedil;&atilde;o industrial" class="img-fluid w-100" src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&amp;fit=crop&amp;w=900&amp;q=80"/><div class="card-body"><span class="small fw-bold text-warning-emphasis">USINAGEM</span><h3>Fresadora</h3><p>Remove material por meio de uma ferramenta rotativa para criar superf&iacute;cies e formatos.</p><button class="btn btn-link p-0 text-primary text-decoration-none" data-bs-target="#infoModal" data-bs-toggle="modal" data-info="A fresadora utiliza uma ferramenta de m&uacute;ltiplas arestas de corte para usinar superf&iacute;cies planas, ranhuras, cavidades e perfis. Pode ser convencional ou controlada por CNC." data-title="Fresadora">Ver detalhes <b>&rarr;</b></button></div></article></div>
-</div>
-<div class="alert alert-light text-center mt-4 d-none" id="emptyState">Nenhuma m&aacute;quina encontrada. Tente outro termo ou categoria.</div>
-<p class="alert alert-warning mt-4">Conte&uacute;do informativo: caracter&iacute;sticas e procedimentos variam conforme o fabricante, o modelo e a aplica&ccedil;&atilde;o de cada equipamento.</p>
-</div></section>
-</main>
-<footer class="bg-dark text-light py-4"><div class="container d-flex flex-column flex-md-row justify-content-between gap-2"><a class="text-white fw-bold fs-5" href="index.html">Indus<span>Hub</span></a><p class="mb-0">Conhecimento que move a ind&uacute;stria.</p><small>&copy; 2026 IndusTech &middot; Projeto informativo</small></div></footer>
-<div aria-hidden="true" class="modal fade" id="infoModal" tabindex="-1"><div class="modal-dialog modal-dialog-centered"><div class="modal-content"><div class="modal-header"><h2 class="modal-title fs-5" id="modalTitle">Detalhes</h2><button aria-label="Fechar" class="btn-close" data-bs-dismiss="modal" type="button"></button></div><div class="modal-body" id="modalInfo"></div><div class="modal-footer"><button class="btn btn-dark" data-bs-dismiss="modal" type="button">Fechar</button></div></div></div></div>
-<script crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script><script src="js/script.js"></script>
-</body></html>
+<body>
+  <header class="bg-primary sticky-top">
+    <nav class="navbar navbar-expand-lg navbar-dark container py-3" aria-label="Navegação principal">
+      <a class="navbar-brand fw-bold" href="index.html" aria-label="IndusTech — página inicial">
+        <span class="badge bg-warning text-dark me-1" aria-hidden="true">I</span>IndusTech
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+      </button>
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2 collapse navbar-collapse" id="menu">
+        <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+        <li class="nav-item"><a class="nav-link active" href="maquinas.html" aria-current="page">Máquinas</a></li>
+        <li class="nav-item"><a class="nav-link" href="setores.html">Setores</a></li>
+        <li class="nav-item"><a class="nav-link" href="profissionais.html">Profissionais</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="bg-primary text-white py-5" aria-labelledby="machines-title">
+      <header class="container">
+        <p class="small fw-bold text-uppercase text-warning">EQUIPAMENTOS INDUSTRIAIS</p>
+        <h1 id="machines-title">Máquinas que <span>movem</span> a produção.</h1>
+        <p class="mb-0">Conheça equipamentos presentes em diferentes processos industriais, entenda suas aplicações e descubra seus principais componentes.</p>
+      </header>
+    </section>
+
+    <section class="py-5" aria-labelledby="catalog-title">
+      <header class="container catalog-toolbar d-flex justify-content-between align-items-end gap-4 mb-4">
+        <section>
+          <h2 class="mb-1" id="catalog-title">Catálogo de máquinas</h2>
+          <p class="text-secondary mb-0">Explore os equipamentos por nome ou categoria.</p>
+        </section>
+        <search class="w-100" role="search">
+          <label class="visually-hidden" for="searchInput">Pesquisar máquina</label>
+          <input class="form-control" id="searchInput" placeholder="Pesquisar máquina..." type="search">
+        </search>
+      </header>
+
+      <fieldset class="container d-flex flex-wrap gap-2 my-3 border-0 p-0" aria-label="Filtrar máquinas por categoria">
+        <legend class="visually-hidden">Filtrar máquinas por categoria</legend>
+        <button class="btn btn-outline-primary btn-sm active" type="button" data-filter="todos" aria-pressed="true">Todas</button>
+        <button class="btn btn-outline-primary btn-sm" type="button" data-filter="usinagem" aria-pressed="false">Usinagem</button>
+        <button class="btn btn-outline-primary btn-sm" type="button" data-filter="movimentacao" aria-pressed="false">Movimentação</button>
+        <button class="btn btn-outline-primary btn-sm" type="button" data-filter="energia" aria-pressed="false">Energia</button>
+        <button class="btn btn-outline-primary btn-sm" type="button" data-filter="processamento" aria-pressed="false">Processamento</button>
+      </fieldset>
+
+      <ul class="container row g-4 mt-1 list-unstyled" id="machineGrid" aria-label="Máquinas industriais">
+        <li class="col-md-6 col-lg-4 machine-item" data-category="usinagem" data-name="torno cnc">
+          <article class="card h-100 overflow-hidden">
+            <figure class="mb-0"><img class="card-img-top img-fluid" src="images/torno-cnc.jpg" alt="Torno CNC durante uma operação de usinagem"></figure>
+            <section class="card-body">
+              <header><span class="small fw-bold text-warning-emphasis">USINAGEM</span><h3 class="h5">Torno CNC</h3></header>
+              <p>Realiza operações de usinagem para produzir peças cilíndricas com precisão e repetibilidade.</p>
+              <button class="btn btn-link p-0 text-primary text-decoration-none" type="button" data-bs-target="#infoModal" data-bs-toggle="modal" data-info="O torno CNC remove material de uma peça em rotação usando ferramentas de corte controladas por computador. É utilizado na fabricação de eixos, buchas, polias e componentes de precisão." data-title="Torno CNC">Ver detalhes <b aria-hidden="true">→</b></button>
+            </section>
+          </article>
+        </li>
+        <li class="col-md-6 col-lg-4 machine-item" data-category="processamento" data-name="prensa hidraulica">
+          <article class="card h-100 overflow-hidden">
+            <figure class="mb-0"><img class="card-img-top img-fluid" src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Equipamento industrial em ambiente fabril"></figure>
+            <section class="card-body">
+              <header><span class="small fw-bold text-warning-emphasis">PROCESSAMENTO</span><h3 class="h5">Prensa hidráulica</h3></header>
+              <p>Utiliza pressão hidráulica para moldar, comprimir ou conformar diferentes materiais.</p>
+              <button class="btn btn-link p-0 text-primary text-decoration-none" type="button" data-bs-target="#infoModal" data-bs-toggle="modal" data-info="A prensa hidráulica usa um sistema de fluido pressurizado para gerar força. Pode ser aplicada em conformação, estampagem, montagem e compactação, conforme o projeto e os dispositivos instalados." data-title="Prensa hidráulica">Ver detalhes <b aria-hidden="true">→</b></button>
+            </section>
+          </article>
+        </li>
+        <li class="col-md-6 col-lg-4 machine-item" data-category="movimentacao" data-name="esteira transportadora">
+          <article class="card h-100 overflow-hidden">
+            <figure class="mb-0"><img class="card-img-top img-fluid" src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Linha de produção industrial"></figure>
+            <section class="card-body">
+              <header><span class="small fw-bold text-warning-emphasis">MOVIMENTAÇÃO</span><h3 class="h5">Esteira transportadora</h3></header>
+              <p>Movimenta materiais e produtos entre diferentes etapas de uma linha de produção.</p>
+              <button class="btn btn-link p-0 text-primary text-decoration-none" type="button" data-bs-target="#infoModal" data-bs-toggle="modal" data-info="A esteira transportadora desloca materiais por meio de uma correia ou superfície móvel. É comum em linhas de montagem, centros de distribuição e processos de embalagem." data-title="Esteira transportadora">Ver detalhes <b aria-hidden="true">→</b></button>
+            </section>
+          </article>
+        </li>
+        <li class="col-md-6 col-lg-4 machine-item" data-category="energia" data-name="motor eletrico">
+          <article class="card h-100 overflow-hidden">
+            <figure class="mb-0"><img class="card-img-top img-fluid" src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Motor e componentes industriais"></figure>
+            <section class="card-body">
+              <header><span class="small fw-bold text-warning-emphasis">ENERGIA</span><h3 class="h5">Motor elétrico</h3></header>
+              <p>Converte energia elétrica em energia mecânica para acionar máquinas e sistemas.</p>
+              <button class="btn btn-link p-0 text-primary text-decoration-none" type="button" data-bs-target="#infoModal" data-bs-toggle="modal" data-info="Motores elétricos acionam bombas, ventiladores, compressores, esteiras e muitas outras máquinas. A seleção depende de potência, rotação, tensão, regime de trabalho e ambiente de instalação." data-title="Motor elétrico">Ver detalhes <b aria-hidden="true">→</b></button>
+            </section>
+          </article>
+        </li>
+        <li class="col-md-6 col-lg-4 machine-item" data-category="energia" data-name="compressor de ar">
+          <article class="card h-100 overflow-hidden">
+            <figure class="mb-0"><img class="card-img-top img-fluid" src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Equipamento técnico industrial"></figure>
+            <section class="card-body">
+              <header><span class="small fw-bold text-warning-emphasis">ENERGIA</span><h3 class="h5">Compressor de ar</h3></header>
+              <p>Comprime e fornece ar para ferramentas pneumáticas e processos industriais.</p>
+              <button class="btn btn-link p-0 text-primary text-decoration-none" type="button" data-bs-target="#infoModal" data-bs-toggle="modal" data-info="O compressor eleva a pressão do ar para armazená-lo ou distribuí-lo em uma rede pneumática. Exige atenção à drenagem de condensado, filtros, lubrificação quando aplicável e inspeções de segurança." data-title="Compressor de ar">Ver detalhes <b aria-hidden="true">→</b></button>
+            </section>
+          </article>
+        </li>
+        <li class="col-md-6 col-lg-4 machine-item" data-category="usinagem" data-name="fresadora">
+          <article class="card h-100 overflow-hidden">
+            <figure class="mb-0"><img class="card-img-top img-fluid" src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Equipamentos de fabricação industrial"></figure>
+            <section class="card-body">
+              <header><span class="small fw-bold text-warning-emphasis">USINAGEM</span><h3 class="h5">Fresadora</h3></header>
+              <p>Remove material por meio de uma ferramenta rotativa para criar superfícies e formatos.</p>
+              <button class="btn btn-link p-0 text-primary text-decoration-none" type="button" data-bs-target="#infoModal" data-bs-toggle="modal" data-info="A fresadora utiliza uma ferramenta de múltiplas arestas de corte para usinar superfícies planas, ranhuras, cavidades e perfis. Pode ser convencional ou controlada por CNC." data-title="Fresadora">Ver detalhes <b aria-hidden="true">→</b></button>
+            </section>
+          </article>
+        </li>
+      </ul>
+
+      <p class="container alert alert-light text-center mt-4 d-none" id="emptyState" role="status">Nenhuma máquina encontrada. Tente outro termo ou categoria.</p>
+      <aside class="container alert alert-warning mt-4" aria-label="Aviso sobre o conteúdo">
+        Conteúdo informativo: características e procedimentos variam conforme o fabricante, o modelo e a aplicação de cada equipamento.
+      </aside>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-light py-4">
+    <section class="container d-flex flex-column flex-md-row justify-content-between gap-2" aria-labelledby="footer-title">
+      <h2 class="visually-hidden" id="footer-title">Informações do IndusTech</h2>
+      <a class="text-white fw-bold fs-5" href="index.html">IndusTech</a>
+      <p class="mb-0">Conhecimento que move a indústria.</p>
+      <small>© 2026 IndusTech · Projeto informativo</small>
+    </section>
+  </footer>
+
+  <section class="modal fade" id="infoModal" tabindex="-1" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
+    <article class="modal-dialog modal-dialog-centered">
+      <section class="modal-content">
+        <header class="modal-header">
+          <h2 class="modal-title fs-5" id="modalTitle">Detalhes</h2>
+          <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </header>
+        <p class="modal-body mb-0" id="modalInfo" aria-live="polite"></p>
+        <footer class="modal-footer">
+          <button class="btn btn-dark" type="button" data-bs-dismiss="modal">Fechar</button>
+        </footer>
+      </section>
+    </article>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

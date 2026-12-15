@@ -8,12 +8,13 @@ document.addEventListener("DOMContentLoaded", () => {
     const container = machineGrid || careerGrid;
     const selector = machineGrid ? ".machine-item" : ".career-item";
     let activeCategory = "todos";
+    const normalize = value => value.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLocaleLowerCase("pt-BR");
 
     const updateResults = () => {
-      const term = searchInput.value.trim().toLocaleLowerCase("pt-BR");
+      const term = normalize(searchInput.value.trim());
       let visible = 0;
       container.querySelectorAll(selector).forEach(item => {
-        const name = (item.dataset.name || item.textContent).toLocaleLowerCase("pt-BR");
+        const name = normalize(`${item.dataset.name || ""} ${item.textContent}`);
         const categoryMatches = !machineGrid || activeCategory === "todos" || item.dataset.category === activeCategory;
         const matches = name.includes(term) && categoryMatches;
         item.classList.toggle("d-none", !matches);
@@ -25,8 +26,11 @@ document.addEventListener("DOMContentLoaded", () => {
     searchInput.addEventListener("input", updateResults);
     document.querySelectorAll("[data-filter]").forEach(button => {
       button.addEventListener("click", () => {
-        document.querySelectorAll("[data-filter]").forEach(item => item.classList.remove("active"));
-        button.classList.add("active");
+        document.querySelectorAll("[data-filter]").forEach(item => {
+          const isActive = item === button;
+          item.classList.toggle("active", isActive);
+          item.setAttribute("aria-pressed", String(isActive));
+        });
         activeCategory = button.dataset.filter;
         updateResults();
       });
