@@ -70,3 +70,10 @@ As imagens do site e o banner deste README são carregados diretamente da [pasta
 ## Sobre o conteúdo
 
 O IndusTech é um projeto informativo e demonstrativo. As características dos equipamentos e as responsabilidades profissionais podem variar conforme o fabricante, o processo industrial, a empresa e a legislação aplicável.
+
+## Creditos 
+
+Criado pelo [Gabriel Lúcio De Araújo](https://github.com/gabrielaraujo-eng).
+Jhon Wensky Pierre
+Davi Miguel Guerra
+Jaco de Souza Rufino
