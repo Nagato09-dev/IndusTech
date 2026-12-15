@@ -6,6 +6,33 @@
     <title>Profissionais</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+    <style>
+        .profession-card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .profession-card .card-img-top {
+            aspect-ratio: 16 / 9;
+            object-fit: cover;
+        }
+
+        @media (hover: hover) {
+            .profession-card:hover {
+                transform: translateY(-0.25rem);
+                box-shadow: var(--bs-box-shadow-lg);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .profession-card {
+                transition: none;
+            }
+
+            .profession-card:hover {
+                transform: none;
+            }
+        }
+    </style>
 </head>
 <body>
     <main>
@@ -30,14 +57,14 @@
         </header>
 
 
-        <section class="bg-secondary text-white py-5">
+        <section class="bg-primary text-white py-5">
             <h1 class="display-6 fw-bold text-center">Profissões Industriais</h1>
             <p class="lead text-center">Conheça responsabilidades e áreas de atuação.</p>
         </section>
         
         <section class="row row-cols-1 row-cols-md-3 justify-content-center g-4 p-5">
         <section class="col">
-            <article class="card">
+            <article class="card shadow-sm profession-card">
             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6dUrmpSs6dybvOoN1maI-K8xcB63Bj4u0zj3yYWgajTpKf6iXyL4G0HU&s=10" class="card-img-top" alt="Imagem de Manutenção">
             <section class="card-body">
                 <small class="text-muted">MANUTENÇÃO</small>
@@ -48,7 +75,7 @@
         </section>
 
         <section class="col">
-            <article class="card ">
+            <article class="card shadow-sm profession-card">
             <img src="https://lh3.googleusercontent.com/rd-d/ALs6j_GBk4_2DKNutrpdOKMBuMDM3EJ7ISV49EstYj0vEoYK3SSNxToJ00usfUytxkafjg5RJoVxInc7IEhUd3LHr4lAbtCT0jkZg9xP3g9a7ibz0PoCSyarqJu-l2Qkmt76_npYnkyaz0-zfQ89ZlgCl_R-QJ4kiXw1A8ReZ_JaznUyR1QOqTUArDI4VWKr_U4M2MtY1ufa_i2LnMJVl58zRJBna3mLwpyT4L0Hivsk-r0mpaL0XXRPbc93v0y3CyZqrSXkKQ8_pmQltw85NAKlUaaMyBjeyYbYQyIRDDkqNe-0v1pPGk_hyP7C71KLAFUB667df5b_jX4Y6JKBZQeV0WZGPrH8ljJJDY9dt99foVtA_YK_3wxhQE0tjReaqMW1PZdaG6NwvK--yyk1Zz4z4Xll8FBgxtSdXEIuUMpZ6L1ezNgQbXEVJDtVRDxp6jOGJuj64aFrgOkQ7r5CP2K3jbMS63RzaxGfcGfb9sIBAVqTFpiYX95-noFyWtqm1p7LOR34bjTgjKbKMyZwWWtUyykq9oakAHv30muBb76wtPWq4nWcFQXpYEH0UcUe6LzVjR8CvMZ4zn3MVHHmhFkRkhJJGghXvz-OkDIsgaVaG6CbrxOgTHFE_nYiNTv1AcvJeBU2rg5fWW2hN8jtqaF4-TrZQIseZqlb7TX6nCCAPm9t5s9t_ueztMqFMTMmgQIFKC9zLv-525LqjzfWkf_0qgtmUIJZ7Gl0tYsJrrwIbLwV9v3PH9OL-zbN9HTLuq6QS488w7ZAboe9k7cd9eR_Cy1p5-3YeDiMIPrgx7aayYd4jfa2c6lEmKu7iLmoRJD1p3RjSJ3yc_GTTPeJUb0EzrmC4_cp13FwrSyIwdphH3Wcb4egbmWtnkAcH9CakcxM2AyBL9W9bAcUiAEDfcPxBIX2SOcWvZdvudyguT-2_p2aY6pD08cSGbyKCvF5s28u70LqjQADBjZyj1sZDimHI9SqE8ovAko8dFLU5nX2ga1fXz7ZhktnZAbob-5-_Iw1H7dM1lAMjUt3MqqWoFpmQ9ACfKc_MoK9sHImQSZxyhH5lPy71uw14RFbWCzv3jDEeu1KCNaYfRle6LSxuWUxJddUfaQRMu6dd2HCuy2O-pdGM537xOOGjDwNKBoo3CYZ3Qd-k4eZp8haQh6yqQnHInI-7IahptPMyAOtZDgg1y0=w1920-h945?auditContext=prefetch" class="card-img-top" alt="...">
             <section class="card-body">
                 <small class="text-muted">MECÂNICA</small>
@@ -59,7 +86,7 @@
         </section>
 
         <section class="col">
-            <article class="card">
+            <article class="card shadow-sm profession-card">
             <img src="https://loja.br.abb.com/media/mageplaza/blog/post/e/l/eletricista-ajustando-instalacao-eletrica-industrial.jpg" class="card-img-top" alt="Elétrica Imagem">
             <section class="card-body">
                 <small class="text-muted">ELÉTRICA</small>
@@ -70,7 +97,7 @@
         </section>
 
         <section class="col">
-            <article class="card">
+            <article class="card shadow-sm profession-card">
             <img src="https://lh3.googleusercontent.com/rd-d/ALs6j_FaOkA5RwTzwWW6yrO2mEMZ8kArIYBuUmhyFERRIfqX8TKaQWxZiSmizMJgE2nbbdwkz_s_0Aoc2n4Y4PQAKq4_F9Gr0Y0vDMWbT-g7-mneGoRmBlc2lYbP9rP6XolfySsnf_pfMK99fjwDFxN8BRWUrUfbCycQzwuE2oHW5nXKHUfxUCu5dLKF85v0Nr1G7BjANDLfIK0_Wxy0nGR8TVgca2U1cIRAnwfJXsVq32dZa41Dj0TB2hapRDGq30YznFlpMUiB9XEO_-FTWd-nlCM5fp5FRl9WYKOBXNJQSv3QamEN1v5S2UTAntRoRCZ4OQy_mKIboV2pyKQstR6SAG3jOv8qAkPuweAcmI6ICCWAbyETTAAVHgTJlf9KWIwDPPXOOh2CaRgFcfm1mGyXzLnQTWCS15_Gm3vFAlr_IgSD84tthIGHfbSdgwGRO5q_4COwcYwo1iUlssW0Eln27K_J1ak1Ce9VvJgxlySyDqzQNhavBKojcniGMm8JF-1xITw8KRuoe6Vl6Sv7CBtDD5o02aJvev24iJNVL_1QF5KVVxKZ0SgqGUs2_AQooMl6XaIUnDA4H6ok3RgLu3QgIpR-kO6b04ZhultBQyL6Hm5zgsvGao_lKTzrvVVasahHhAcTz_ECHIsXgnFe4RZiEvH8bF1J6NMukd6RSczcWX9X7q6-WxUFaPPPuEnAFsGNKAGBYJzglBcGCmkY5X3pIqatE2xeKMeYi-YIB580HYCyr9WL2sMBzGtcxilLorIoyRFigAzNDCkoXtlp6IzNI3mACYVg-CbxRqoDvMIp6lkExsGctOc2RZEfRleRrvawz7wRBrbErLVM8vxwV905_9SBl-wZ7armIpJ-W7_TLtlI-ffcKFRjOCD9YUgqUQdklx0ndnzZcrGM8uiCk3_A20WI0vbfTRsPKMHVLAgayI5-O_Bsirqb0dVuSicHOmVsUJCsBSxJp_5sH731S5TRpm3IaUHJVLn69jAcVCp4zlZOIp7lxFY-320QD9izh3GbRsLLPc2thhIFuxjgLvTQ7MwqaUZro-fuSWUmWE0ENre3LDHNATID5m8V9dhdAoI4TMkVXmYD5WeYcMwsjY3wh1ywgCCWz4cEioUJT4A4MJ4_PKO3HMbkB0d5PPuETU5_LjiZ5tORPfJqSCQ8905ckV0Io3xSvnki3r3dPHsey-A=w1920-h945?auditContext=prefetch" class="card-img-top" alt="Engenharia Imagem">
             <section class="card-body">
                 <small class="text-muted">ENGENHARIA</small>
@@ -81,7 +108,7 @@
         </section>
 
         <section class="col">
-            <article class="card">
+            <article class="card shadow-sm profession-card">
             <img src="https://lh3.googleusercontent.com/rd-d/ALs6j_Ef9QrRvMqZe9PqTgDZ_klCUC7NIjPrCgzHOFH7GkJjXP-HPeidmLL8QV6rLK6uQck1EsLx_N7eM5IPucuS0M3g4KdYRZdO9ez9qqMcMc356pCCZ3-5BNzxRvbm1mnpqvnGRP6eNxbxIiSFPvUqeGfQn_GqGHdA8_gPTBryeDuZjcF5vl2jXu-j2pSU0LibA6dyLmQe8bGa56HFebjLDAydPkw3mQt5UwSJ_UadLtM2iK7hFt1fGMXmhHZ2PyQdyl_njs2iizKKeQdPLxD8qil7ZHGDs9_rZjYKkPPz3o0blHPKKCKMylzOrzFWsC595XdZxWT3wy-lYfgtun6tq6UJBQTk3FEGIUs_d68mdAwpHEt5hJ_IvT3T0VUVaXkaNEfXIu75G2QslxzYrHnw6kSirYb0pmp5Vvds9m7a5IXy5fTOlxEyDWrjgFq-ELL3YW4QrLthz8JtIUOkfzv294YCynlCkO1qa0NN8mKLdk4ULSgu3wqqWl7B54W2GuWaesCH79JfuG1EfsvcKdRrToFHiCf4L2emql0gF-xwvogVcdKDLO6oni0cy9xQtMB3_3uwkQX3_9Jisq2_EjpL8Ha1ccxwEdozfIsw1dNcgIOe9zdWGJwcACv42jHfhdY7m_GW-o3QFgfiy_NpWYNOkuwZJcWmj6-82inDWQrjYm_PrR4ZIdpryYJzLrM6RjhZ2zG1z_8LBybWSg0Oy6QKBHIoy4Lb3JguwcCxN9znIbvwZgAMH8xvEgkOD-B8VWNxPM04_eK9gf4CPiVpZ2uymBIjukQt7qIDVA796bOdnUZHzPoH5ISj_viDLcEBgCmnCn0GZqpfB8MOc4zEjn1AVNmpZa-h8TNRxnDWaTXSZgpVJaefy3Ia9Zb6AT-P_OuRr65oyXYI5yi7nn37tAIL43ysjvrA0o1tvaDCXT9DHNnoDILGyExtvo62q2imke9AGNJf44JJqeCAuBxzyX1Lu3BHgN9JgdeUoXuhJyPFrXSL-eL2d5PfvrXqoXyzEpxxOyHh8IDg-nrNkNGj0bvtzoOM4Sf0IQwxhGo5BSsvkmmioylt5POJP7ENfPosWxdOnnX-qYfuussZxoaw9wUhjMGGwZTOQqmSwLZ6xId-NKHR8nAOg29cjRuaKSHAwkF4EbNoZAlouvQVYouaWB9pH12265vq4aIRGoOZ-FO_d74=w1920-h945?auditContext=prefetch" class="card-img-top" alt="Automação Imagem">
             <section class="card-body">
                 <small class="text-muted">AUTOMAÇÃO</small>
@@ -92,7 +119,7 @@
         </section>
 
         <section class="col">
-            <article class="card">
+            <article class="card shadow-sm profession-card">
             <img src="https://static.portaldaindustria.com.br/portaldaindustria/noticias/media/imagem_plugin/shutterstock_FXolVdz.jpg" class="card-img-top" alt="Produção Imagem">
             <section class="card-body">
                 <small class="text-muted">PRODUÇÃO</small>
@@ -103,7 +130,7 @@
         </section>
 
         <section class="col">
-            <article class="card">
+            <article class="card shadow-sm profession-card">
             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDeuyHdtY1aJSknIPjzthD36GQDREaUN3f6mSohwnGUwuYaFWYrbdDKqE&s=10" class="card-img-top" alt="Produção Auxiliar Imagem">
             <section class="card-body">
                 <small class="text-muted">PRODUÇÃO</small>
