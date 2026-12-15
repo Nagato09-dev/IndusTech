@@ -74,6 +74,6 @@ O IndusTech é um projeto informativo e demonstrativo. As características dos e
 ## Creditos 
 
 Criado pelo [Gabriel Lúcio De Araújo](https://github.com/gabrielaraujo-eng).
-Jhon Wensky Pierre
-Davi Miguel Guerra
-Jaco de Souza Rufino
+Jhon Wensky Pierre.
+Davi Miguel Guerra.
+Jaco de Souza Rufino.
