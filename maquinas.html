@@ -39,8 +39,8 @@
       </header>
     </section>
 
-    <section class="py-5" aria-labelledby="catalog-title">
-      <header class="container catalog-toolbar d-flex flex-column align-items-center text-center gap-3 mb-4">
+    <section class="container py-5" aria-labelledby="catalog-title">
+      <header class="catalog-toolbar d-flex flex-column align-items-center text-center gap-3 mb-4">
         <section>
           <h2 class="mb-1" id="catalog-title">Catálogo de máquinas</h2>
           <p class="text-secondary mb-0">Explore os equipamentos por nome ou categoria.</p>
@@ -51,7 +51,7 @@
         </search>
       </header>
 
-      <fieldset class="container d-flex flex-wrap justify-content-center gap-2 my-3 border-0 p-0" aria-label="Filtrar máquinas por categoria">
+      <fieldset class="d-flex flex-wrap justify-content-center gap-2 my-3 border-0 p-0" aria-label="Filtrar máquinas por categoria">
         <legend class="visually-hidden">Filtrar máquinas por categoria</legend>
         <button class="btn btn-outline-primary btn-sm active" type="button" data-filter="todos" aria-pressed="true">Todas</button>
         <button class="btn btn-outline-primary btn-sm" type="button" data-filter="usinagem" aria-pressed="false">Usinagem</button>
@@ -60,7 +60,7 @@
         <button class="btn btn-outline-primary btn-sm" type="button" data-filter="processamento" aria-pressed="false">Processamento</button>
       </fieldset>
 
-      <ul class="container row g-4 mt-1 list-unstyled" id="machineGrid" aria-label="Máquinas industriais">
+      <ul class="row justify-content-center g-4 mt-1 list-unstyled" id="machineGrid" aria-label="Máquinas industriais">
         <li class="col-md-6 col-lg-4 machine-item" data-category="usinagem" data-name="torno cnc">
           <article class="card h-100 overflow-hidden">
             <figure class="mb-0"><img class="card-img-top img-fluid" src="https://drive.google.com/thumbnail?id=1fO3EGSCqNaBJJ0TwUOi_GDM9kQmJKqGo&amp;sz=w1200" alt="Torno CNC durante uma operação de usinagem"></figure>
@@ -123,8 +123,8 @@
         </li>
       </ul>
 
-      <p class="container alert alert-light text-center mt-4 d-none" id="emptyState" role="status">Nenhuma máquina encontrada. Tente outro termo ou categoria.</p>
-      <aside class="container alert alert-warning text-center mt-4" aria-label="Aviso sobre o conteúdo">
+      <p class="alert alert-light text-center mt-4 d-none" id="emptyState" role="status">Nenhuma máquina encontrada. Tente outro termo ou categoria.</p>
+      <aside class="alert alert-warning text-center mt-4" aria-label="Aviso sobre o conteúdo">
         Conteúdo informativo: características e procedimentos variam conforme o fabricante, o modelo e a aplicação de cada equipamento.
       </aside>
     </section>
