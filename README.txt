@@ -1,10 +1,7 @@
-INDUSHUB — PORTAL INFORMATIVO INDUSTRIAL
+INDUSTECH — PORTAL INFORMATIVO INDUSTRIAL
 
-Páginas: index.html (Home), maquinas.html, setores.html e profissionais.html.
-Estilos: css/style.css. Interações: js/script.js.
+Projeto desenvolvido com HTML5, CSS, JavaScript puro e Bootstrap 5.3.9 via CDN.
 
-Tecnologias: HTML5, CSS3, JavaScript puro e Bootstrap 5.3.9 via CDN.
-A página inicial foi ajustada para seguir o wireframe: cabeçalho, banner coral amplo, bloco de apresentação e três cards simples.
+Páginas: Home, Máquinas, Setores e Profissionais.
 
-Execução: extraia o ZIP, abra a pasta no VS Code e execute index.html com Live Server.
-As imagens são externas e o Bootstrap é carregado por CDN; é necessária conexão com a internet.
+Para abrir, execute o arquivo index.html no navegador. As imagens, a fonte e o Bootstrap são carregados pela internet.

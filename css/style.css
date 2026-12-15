@@ -1,139 +1,19 @@
-
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
-
 :root {
     --navy: #14283F;
     --orange: #F28C28;
     --light: #E9EEF2;
     --slate: #263746;
+    --bs-primary: #14283F;
+    --bs-primary-rgb: 20, 40, 63;
+    --bs-secondary: #263746;
+    --bs-secondary-rgb: 38, 55, 70;
+    --bs-warning: #F28C28;
+    --bs-warning-rgb: 242, 140, 40;
+    --bs-light: #E9EEF2;
+    --bs-light-rgb: 233, 238, 242;
 }
 
-* {
-    box-sizing: border-box;
-}
-
-body {
-    font-family: 'DM Sans', Arial, sans-serif;
-    color: var(--slate);
-    margin: 0;
-}
-
-a {
-    text-decoration: none;
-}
-
-/* Menu */
-.site-nav {
-    background: var(--navy);
-    padding: 15px 0;
-}
-
-.nav-link {
-    color: white !important;
-}
-
-/* Banner */
-.home-banner {
-    background: #FA7077;
-    padding: 80px 0;
-    border-bottom: 5px solid #57B7E8;
-}
-
-.banner-copy h1 {
-    color: var(--navy);
-    font-size: 3rem;
-    font-weight: 700;
-}
-
-.banner-copy p {
-    color: var(--slate);
-}
-
-.btn-banner {
-    background: var(--navy);
-    color: white;
-    padding: 12px 20px;
-}
-
-/* Seções */
-.section-pad {
-    padding: 60px 0;
-}
-
-.section-soft {
-    background: var(--light);
-}
-
-h2 {
-    color: var(--navy);
-}
-
-/* Cards */
-.feature-card,
-.catalog-card,
-.sector-card,
-.career-card {
-    background: white;
-    border: 1px solid #ddd;
-    padding: 20px;
-    height: 100%;
-}
-
-.feature-card h3,
-.catalog-card h3,
-.sector-card h3,
-.career-card h3 {
-    color: var(--navy);
-}
-
-.feature-card p,
-.catalog-card p,
-.sector-card p,
-.career-card p {
-    color: var(--slate);
-}
-
-/* Páginas internas */
-.page-hero {
-    background: var(--navy);
-    color: white;
-    padding: 60px 0;
-}
-
-.page-hero h1 {
-    color: var(--orange);
-}
-
-/* Pesquisa e filtros */
-.search-box {
-    max-width: 330px;
-}
-
-.filter-btn {
-    padding: 8px 15px;
-    border: 1px solid var(--navy);
-    background: white;
-}
-
-.filter-btn.active {
-    background: var(--navy);
-    color: white;
-}
-
-/* Rodapé */
-.site-footer {
-    background: var(--navy);
-    color: white;
-    padding: 25px 0;
-}
-
-/* Celulares */
 @media (max-width: 767px) {
-    .banner-copy h1 {
-        font-size: 2.2rem;
-    }
-
-    .section-pad {
-        padding: 40px 0;
-    }
+    .home-banner { text-align: center; }
+    .section-heading, .catalog-toolbar { align-items: stretch !important; flex-direction: column; }
 }
