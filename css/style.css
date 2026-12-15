@@ -91,6 +91,28 @@ figure {
   max-width: 900px;
 }
 
+.card-body {
+  text-align: center;
+}
+
+.catalog-toolbar > section {
+  max-width: 780px;
+}
+
+.catalog-toolbar search {
+  width: 100%;
+  max-width: 680px;
+  margin-inline: auto;
+}
+
+#careerGrid .card > section {
+  width: 100%;
+}
+
+#careerGrid .badge {
+  min-width: 2.5rem;
+}
+
 @media (max-width: 767px) {
   .home-banner {
     min-height: 500px;
